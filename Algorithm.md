@@ -10,13 +10,23 @@ Several techniques are possible in order to obtain the reflection and transmissi
 
 The optical electric field at any point in the system can be resolved into two components corresponding to the resultant total electric field; one component propagating in the positive _x_ direction and one in the negative _x_ direction, which at a position _x_ in layer _j_ are denoted **E**<sub>0</sub><sup>+</sup>(_x_) and **E**<sub>0</sub><sup>-</sup>(_x_), respectively. An interface matrix (matrix of refraction) then describes each interface in the structure:
 
-|<img src="https://latex.codecogs.com/gif.latex?\large&space;\textbf{I}_{jk}=\frac{1}{t_{jk}}\begin{bmatrix}&space;1&space;&&space;r_{jk}\\&space;r_{jk}&space;&&space;1&space;\end{bmatrix}"/>|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(1)|
+|<img src="https://latex.codecogs.com/gif.latex?\textbf{I}_{jk}=\frac{1}{t_{jk}}\begin{bmatrix}&space;1&space;&&space;r_{jk}\\&space;r_{jk}&space;&&space;1&space;\end{bmatrix}"/>|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(1)|
 |:---|---:|
 
 where _t<sub>jk</sub>_ and _r<sub>jk</sub>_ are the Fresnel complex transmission and reflection coefficients at interface _jk_. For light with the electric field perpendicular to the plane of incidence (s-polarized or TE waves) the Fresnel complex reflection and transmission coefficients are defined by:
 
-|<img src="https://latex.codecogs.com/gif.latex?\large&space;r_{jk}^{TE}=\frac{q_{j}-q_{k}}{q_{j}&plus;q_{k}}"/>|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(2a)|
+|<img src="https://latex.codecogs.com/gif.latex?r_{jk}^{TE}=\frac{q_{j}-q_{k}}{q_{j}&plus;q_{k}}"/>|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(2a)|
 |:---|---:|
 
-|<img src="https://latex.codecogs.com/gif.latex?\large&space;t_{jk}^{TE}=\frac{2q_{j}}{q_{j}&plus;q_{k}}"/>|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(2b)|
+|<img src="https://latex.codecogs.com/gif.latex?t_{jk}^{TE}=\frac{2q_{j}}{q_{j}&plus;q_{k}}"/>|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(2b)|
 |:---|---:|
+
+and for light with the electric field parallel to the plane of incidence (p-polarized or TM waves) as:
+
+|<img src="https://latex.codecogs.com/gif.latex?r_{jk}^{TM}=\frac{\tilde{n}_{j}^{2}q_{k}-\tilde{n}_{k}^{2}q_{j}}{\tilde{n}_{j}^{2}q_{k}&plus;\tilde{n}_{k}^{2}q_{j}}"/>|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(3a)|
+|:---|---:|
+
+|<img src="https://latex.codecogs.com/gif.latex?t_{jk}^{TM}=\frac{2\tilde{n}_{j}\tilde{n}_{k}q_{j}}{\tilde{n}_{j}^{2}q_{k}&plus;\tilde{n}_{k}^{2}q_{j}}"/>|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(3b)|
+|:---|---:|
+
+
